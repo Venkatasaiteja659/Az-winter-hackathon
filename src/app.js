@@ -25,4 +25,12 @@ res.status(200).json(
   ]
 );
 });
+
+app.get("/slots", (req, res) => {
+    res.status(200).json([
+        { id: 1, time: "10:00", available: true },
+        { id: 2, time: "11:00", available: true },
+        { id: 3, time: "12:00", available: true }
+    ]);
+});
 export default app;
